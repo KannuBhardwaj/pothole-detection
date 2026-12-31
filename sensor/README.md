@@ -1,7 +1,6 @@
-# Pothole detection and warning: sensor unit
+# Sensor unit
 
-A two-wheeler project that records road jolts and tags them with GPS, built by a team of four.
-This repo holds the ESP32 sensor unit, which is my part.
+The ESP32 unit that records road jolts and tags them with GPS. Part of [pothole detection and warning](../README.md).
 
 ```mermaid
 flowchart LR
@@ -50,9 +49,6 @@ The SD module failed on 3V3 because it only received 2.33 V. On 5Vin it read 4.7
 - MPU6050 and GPS working together on the ESP32-S3
 - SD card failed on a 2.33 V supply; moved it to 5Vin (4.77 V) and it passed all 4 checks
 - Evening: full logger outdoors (`ride_017.csv`), 39 events, 3,900 rows, 13 hit and 26 normal windows, 34 with a position. Hits came from hand taps and walking.
-
-### 24 Dec 2026
-- Vest power chain on breadboard: cell output 4.18 V, MT3608 boost adjusted from 15 V to 5.0 V, 5 V confirmed at the rails and ESP32-C3 pin
 
 ### 23 Dec 2026
 - Moved to the ESP32-S3: alive test passed, 16 MB flash, Wi-Fi scan found 11 to 15 networks
