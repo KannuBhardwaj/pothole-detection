@@ -10,7 +10,11 @@
 
 ## 26 Dec 2026
 - MPU6050 and GPS working together on the ESP32-S3
-- SD card failed on a 2.33 V supply; moved it to 5Vin (4.77 V) and it passed all 4 checks
+- SD card debug (done with AI guidance):
+  - Problem: the card kept failing to mount and format
+  - Measured: the module got only 2.33 V at the card when fed from 3V3, because its onboard regulator needs a 5 V input
+  - Second fault: the S3 board's 5Vin pin was dead, so I bridged its IN-OUT solder pad
+  - Result: 5Vin read 4.77 V, and after a format all 4 SD checks passed
 - Evening: full logger outdoors (`ride_017.csv`), 39 events, 3,900 rows, 13 hit and 26 normal windows, 34 with a position. Hits came from hand taps and walking.
 
 <img src="photos/1798722551830_image.png" width="400" alt="Breadboard with GPS antenna and sensors">
