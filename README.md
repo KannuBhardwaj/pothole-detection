@@ -44,6 +44,7 @@ The SD module failed on 3V3 because it only received 2.33 V. On 5Vin it read 4.7
 
 ### 28 Dec 2026
 - On the perfboard, GPS power worked after resoldering. The rest is not tested yet.
+- Currently stuck because of my soldering iron; I'll continue after going back to campus.
 
 ### 26 Dec 2026
 - MPU6050 and GPS working together on the ESP32-S3
