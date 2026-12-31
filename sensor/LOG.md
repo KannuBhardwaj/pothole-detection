@@ -4,13 +4,16 @@
 - On the perfboard, GPS power worked after resoldering. The rest is not tested yet.
 - Currently stuck because of my soldering iron; I'll continue after going back to campus.
 
+<img src="photos/1798722566290_image.png" width="400" alt="Perfboard with the header pins soldered">
+<img src="photos/1798722569060_image.png" width="400" alt="ESP32-S3, MPU6050 and GPS module on the perfboard">
+<img src="photos/1798722574074_image.png" width="400" alt="Wiring on the underside of the perfboard">
+
 ## 26 Dec 2026
 - MPU6050 and GPS working together on the ESP32-S3
 - SD card failed on a 2.33 V supply; moved it to 5Vin (4.77 V) and it passed all 4 checks
 - Evening: full logger outdoors (`ride_017.csv`), 39 events, 3,900 rows, 13 hit and 26 normal windows, 34 with a position. Hits came from hand taps and walking.
 
-## 24 Dec 2026
-- Vest power chain on breadboard: cell output 4.18 V, MT3608 boost adjusted from 15 V to 5.0 V, 5 V confirmed at the rails and ESP32-C3 pin
+<img src="photos/1798722551830_image.png" width="400" alt="Breadboard with GPS antenna and sensors">
 
 ## 23 Dec 2026
 - Moved to the ESP32-S3: alive test passed, 16 MB flash, Wi-Fi scan found 11 to 15 networks
@@ -24,3 +27,5 @@
 ## 6 Dec 2026
 - MPU6050 working over I2C with custom register code (ESP32-S2)
 - Tap test: soft taps 3.14 to 6.21 m/s², medium taps 5.39 to 28.77; threshold set to 5.0 m/s²
+
+<img src="photos/1798722537876_image.png" width="400" alt="MPU6050 wired to the ESP32-S2 on a breadboard">
